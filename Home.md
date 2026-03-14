@@ -3,3 +3,4 @@ Welcome to the cerulena.github.io wiki!
 ### 14/3/2025
 虽然现在这里比较贫瘠，但是我相信他会变得丰富起来！
 * 修复了'Embossed'导出视频时码率丢失的问题Embossed
+* 发现了会有莫名噪点的问题
